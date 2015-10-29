@@ -1,0 +1,1 @@
+![connection scheme](https://github.com/maciek252/DroneELT/blob/master/img/DroneELT.svg.png)Welcome to the DroneELT wiki!
